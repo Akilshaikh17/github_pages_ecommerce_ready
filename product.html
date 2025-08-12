@@ -1,0 +1,14 @@
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product — My GitHub-Shop</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="topbar"><div class="brand"><a href="/">My GitHub-Shop</a></div><nav><a href="index.html">Home</a><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></nav></header>
+<main class="container">
+  <div id="product"></div>
+  <hr>
+  <h3>Reviews</h3><div id="reviews"></div>
+  <form id="rev-form"><input name="name" placeholder="Your name" required><br><select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><br><textarea name="comment" placeholder="Write review" required></textarea><br><button>Submit Review</button></form>
+</main>
+<script src="js/app.js"></script>
+<script>site.renderProductDetail();</script>
+</body></html>
